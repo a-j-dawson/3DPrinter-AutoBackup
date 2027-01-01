@@ -98,8 +98,8 @@
     "show_printer_switcher": false,
     "ste3": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"job_id\":\"000238\",\"object_height\":20.0,\"start_time\":1798791021.761442}",
-        "outlines": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"objects\":[[[97.8,84.8],[98.8,83.8],[102.8,83.8],[107.8,86.3],[122.3,104.8],[122.3,132.8],[118.8,136.3],[105.3,136.3],[97.8,86.3],[97.8,84.8]]]}"
+        "last_occupied": "{\"filename\":\"Bit holder V5_PETG_44m50s.gcode\",\"job_id\":\"000239\",\"object_height\":12.96,\"start_time\":1798799890.8378305}",
+        "outlines": "{\"filename\":\"Bit holder V5_PETG_44m50s.gcode\",\"objects\":[[[89.7,106.7],[89.8,105.8],[90.1,104.9],[90.7,104.2],[91.4,103.6],[92.3,103.3],[93.2,103.2],[127.2,103.3],[128.1,103.5],[128.9,103.9],[129.5,104.5],[130.0,105.2],[130.3,106.1],[130.3,106.9],[130.2,107.8],[129.8,108.6],[129.2,109.3],[128.4,109.8],[113.6,116.2],[110.9,116.8],[107.3,116.8],[91.4,109.8],[90.7,109.2],[90.1,108.5],[89.8,107.6],[89.7,106.7]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -180,20 +180,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.8205555555555898
+            "used_h": 1.7719444444446273
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.8205555555555898
+            "used_h": 1.7719444444446273
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.8205555555555898
+            "used_h": 1.7719444444446273
           }
         },
-        "total_h": 0.8205555555555898
+        "total_h": 1.7719444444446273
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
