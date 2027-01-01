@@ -93,7 +93,8 @@
     "show_printer_switcher": false,
     "ste3": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Tape-v0.01_PETG_36m43s.gcode\",\"job_id\":\"000236\",\"object_height\":15.04,\"start_time\":1786695431.0578017}"
+        "last_occupied": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"job_id\":\"000237\",\"object_height\":20.0,\"start_time\":1798790814.700979}",
+        "outlines": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"objects\":[[[97.8,84.8],[98.8,83.8],[102.8,83.8],[107.8,86.3],[122.3,104.8],[122.3,132.8],[118.8,136.3],[105.3,136.3],[97.8,86.3],[97.8,84.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
