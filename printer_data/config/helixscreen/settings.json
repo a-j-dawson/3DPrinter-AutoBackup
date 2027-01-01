@@ -98,7 +98,7 @@
     "show_printer_switcher": false,
     "ste3": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"job_id\":\"000237\",\"object_height\":20.0,\"start_time\":1798790814.700979}",
+        "last_occupied": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"job_id\":\"000238\",\"object_height\":20.0,\"start_time\":1798791021.761442}",
         "outlines": "{\"filename\":\"Bit holder V5_PETG_1h20m.gcode\",\"objects\":[[[97.8,84.8],[98.8,83.8],[102.8,83.8],[107.8,86.3],[122.3,104.8],[122.3,132.8],[118.8,136.3],[105.3,136.3],[97.8,86.3],[97.8,84.8]]]}"
       },
       "default_macros": {
@@ -180,20 +180,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 0.8205555555555898
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 0.8205555555555898
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 0.8205555555555898
           }
         },
-        "total_h": 0.0
+        "total_h": 0.8205555555555898
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
